@@ -28,7 +28,6 @@ import { Attachment } from '@edifice.io/tiptap-extensions/attachment';
 import { Audio } from '@edifice.io/tiptap-extensions/audio';
 import { ConversationHistory } from '@edifice.io/tiptap-extensions/conversation-history';
 import { H5P } from '@edifice.io/tiptap-extensions/h5p';
-import { CustomHeading } from '@edifice.io/tiptap-extensions/heading';
 import { CustomHighlight } from '@edifice.io/tiptap-extensions/highlight';
 import { Hyperlink } from '@edifice.io/tiptap-extensions/hyperlink';
 import { Iframe } from '@edifice.io/tiptap-extensions/iframe';
