@@ -96,6 +96,66 @@ describe('POST /transform — API contract used by fr.wseduc.transformer (web-ut
     expect(types).toContain('converstationHistory');
   });
 
+  describe('h5p (exercises of edifice-h5p, opt-in)', () => {
+    const ACTIVITY_ID = '3f0c2a8e-6b1d-4c1e-9a57-0b5c7f1d2e3a';
+    const BLOCK_HTML = `<p>Avant</p><div data-type="h5p" data-activity-id="${ACTIVITY_ID}"><a href="/exercices/embed/${ACTIVITY_ID}">Exercice</a></div><p>Après</p>`;
+
+    it('keeps the activity id from HTML to JSON and back', async () => {
+      const toJson = await request(app)
+        .post('/transform')
+        .send({
+          requestedFormats: ['json'],
+          contentVersion: 0,
+          htmlContent: BLOCK_HTML,
+          jsonContent: null,
+          additionalExtensionIds: ['h5p'],
+        })
+        .expect(200);
+
+      const nodes = toJson.body.jsonContent.content;
+      expect(nodes).toContainEqual({
+        type: 'h5p',
+        attrs: { activityId: ACTIVITY_ID },
+      });
+      expect(JSON.stringify(nodes)).toContain('Après');
+
+      const toHtml = await request(app)
+        .post('/transform')
+        .send({
+          requestedFormats: ['html'],
+          contentVersion: 1,
+          htmlContent: null,
+          jsonContent: toJson.body.jsonContent,
+          additionalExtensionIds: ['h5p'],
+        })
+        .expect(200);
+
+      expect(toHtml.body.htmlContent).toContain(
+        `data-activity-id="${ACTIVITY_ID}"`,
+      );
+      expect(toHtml.body.htmlContent).toContain(
+        `/exercices/embed/${ACTIVITY_ID}`,
+      );
+    });
+
+    it('creates no h5p node for an application that does not opt in', async () => {
+      const res = await request(app)
+        .post('/transform')
+        .send({
+          requestedFormats: ['json'],
+          contentVersion: 0,
+          htmlContent: BLOCK_HTML,
+          jsonContent: null,
+          additionalExtensionIds: [],
+        })
+        .expect(200);
+
+      const json = JSON.stringify(res.body.jsonContent);
+      expect(json).not.toContain('"type":"h5p"');
+      expect(json).toContain('Après');
+    });
+  });
+
   it('handles a full kitchen-sink document without error', async () => {
     const res = await request(app)
       .post('/transform')
