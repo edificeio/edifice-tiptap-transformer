@@ -70,7 +70,7 @@ Chaque extension custom de `EXTENSIONS`
 
 - **Base** : `core` (titres, gras, listes, citation...)
 - **Edifice** : `hyperlink`, `linker`, `image`, `video`, `audio`, `iframe`, `attachments`,
-  `information-pane`, `alert`, `mathjax`, `table`, `font-size`, `line-height`, `highlight`, `text-align`
+  `information-pane`, `alert`, `mathjax`, `inline-math`, `table`, `font-size`, `line-height`, `highlight`, `text-align`
 - **Legacy** (`legacy/`) : paragraphe `div[style]`, tableau "template", alerte `p.info`/`div.warning`,
   cellule `td[style]` alignée, image "smiley"
 - **`kitchen-sink/`** : un document combinant l'essentiel, en test de fumée structurel
@@ -140,8 +140,9 @@ Ne jamais mettre à jour un golden juste pour faire passer un test sans avoir co
 
 Avant le build/déploiement de l'image, le `Jenkinsfile` lance :
 
-1. `docker compose run --rm node sh -c "pnpm i --frozen-lockfile && pnpm test"` — unitaire + intégration,
-   via l'image CI partagée `opendigitaleducation/node:18-alpine-pnpm` (le `Dockerfile` du service n'est
+1. `docker compose run --rm -u $(id -u):$(id -g) node sh -c "npm i -g pnpm@8.6.6 --prefix /tmp/pnpm-local … && /tmp/pnpm-local/bin/pnpm i --frozen-lockfile && /tmp/pnpm-local/bin/pnpm test"` — unitaire + intégration
+   (équivalent de `pnpm test:docker`, avec pnpm installé dans `/tmp` pour l'utilisateur de Jenkins),
+   via l'image CI partagée `opendigitaleducation/node:24-alpine-pnpm` (le `Dockerfile` du service n'est
    pas impliqué).
 2. `./scripts/run-integration-docker-tests.sh` — build + démarrage du vrai conteneur `content-transformer`
    (le `Dockerfile` de production, inchangé), puis `test:smoke` dessus via la même image CI.

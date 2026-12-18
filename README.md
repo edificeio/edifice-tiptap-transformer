@@ -167,4 +167,4 @@ docker-compose run --rm load-tester run src/index.js # Starts the tests
 
 ## Extension
 
-To add more files to the test set, add html files in `test/data/big` or `test/data/small` (depending on its size) and make sure to change the way `smallHtmls` and `bigHtmls` are loaded in [index.ts](./index.ts).
+To add more files to the test set, add html files in `test/data/big` or `test/data/small` (depending on its size) and make sure to change the way `smallHtmls` and `bigHtmls` are loaded in the k6 script [test/src/index.js](./test/src/index.js).
