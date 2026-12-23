@@ -9,7 +9,7 @@ RUN npm install -g pnpm@8.6.6
 WORKDIR /usr/src/app
 
 # Install app dependencies
-COPY package*.json ./
+COPY package*.json .npmrc ./
 
 # devDeps are needed for the build below (tsc)
 RUN pnpm i --no-frozen-lockfile

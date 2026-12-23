@@ -7,7 +7,7 @@ settings:
 dependencies:
   '@edifice.io/tiptap-extensions':
     specifier: develop
-    version: 2.6.13-develop.20261109162922(@edifice.io/utilities@2.6.13-develop.20261109162922)(@tiptap/core@3.32.0)(@tiptap/extension-blockquote@3.32.0)(@tiptap/extension-bold@3.32.0)(@tiptap/extension-code-block@3.32.0)(@tiptap/extension-code@3.32.0)(@tiptap/extension-document@3.32.0)(@tiptap/extension-hard-break@3.32.0)(@tiptap/extension-heading@3.32.0)(@tiptap/extension-highlight@3.32.0)(@tiptap/extension-horizontal-rule@3.32.0)(@tiptap/extension-image@3.32.0)(@tiptap/extension-italic@3.32.0)(@tiptap/extension-link@3.32.0)(@tiptap/extension-list@3.32.0)(@tiptap/extension-paragraph@3.32.0)(@tiptap/extension-strike@3.32.0)(@tiptap/extension-table@3.32.0)(@tiptap/extension-text-style@3.32.0)(@tiptap/extension-text@3.32.0)(@tiptap/extensions@3.32.0)(@tiptap/html@3.32.0)(@tiptap/pm@3.32.0)(@tiptap/starter-kit@3.32.0)
+    version: 2.6.20-develop.20261217100908(@edifice.io/utilities@2.6.20-develop.20261217100908)(@tiptap/core@3.32.0)(@tiptap/extension-blockquote@3.32.0)(@tiptap/extension-bold@3.32.0)(@tiptap/extension-code-block@3.32.0)(@tiptap/extension-code@3.32.0)(@tiptap/extension-document@3.32.0)(@tiptap/extension-hard-break@3.32.0)(@tiptap/extension-heading@3.32.0)(@tiptap/extension-highlight@3.32.0)(@tiptap/extension-horizontal-rule@3.32.0)(@tiptap/extension-image@3.32.0)(@tiptap/extension-italic@3.32.0)(@tiptap/extension-link@3.32.0)(@tiptap/extension-list@3.32.0)(@tiptap/extension-paragraph@3.32.0)(@tiptap/extension-strike@3.32.0)(@tiptap/extension-table@3.32.0)(@tiptap/extension-text-style@3.32.0)(@tiptap/extension-text@3.32.0)(@tiptap/extensions@3.32.0)(@tiptap/html@3.32.0)(@tiptap/pm@3.32.0)(@tiptap/starter-kit@3.32.0)
   '@tiptap/core':
     specifier: 3.32.0
     version: 3.32.0(@tiptap/pm@3.32.0)
@@ -204,10 +204,10 @@ packages:
     engines: {node: '>=6.9.0'}
     dev: true
 
-  /@edifice.io/tiptap-extensions@2.6.13-develop.20261109162922(@edifice.io/utilities@2.6.13-develop.20261109162922)(@tiptap/core@3.32.0)(@tiptap/extension-blockquote@3.32.0)(@tiptap/extension-bold@3.32.0)(@tiptap/extension-code-block@3.32.0)(@tiptap/extension-code@3.32.0)(@tiptap/extension-document@3.32.0)(@tiptap/extension-hard-break@3.32.0)(@tiptap/extension-heading@3.32.0)(@tiptap/extension-highlight@3.32.0)(@tiptap/extension-horizontal-rule@3.32.0)(@tiptap/extension-image@3.32.0)(@tiptap/extension-italic@3.32.0)(@tiptap/extension-link@3.32.0)(@tiptap/extension-list@3.32.0)(@tiptap/extension-paragraph@3.32.0)(@tiptap/extension-strike@3.32.0)(@tiptap/extension-table@3.32.0)(@tiptap/extension-text-style@3.32.0)(@tiptap/extension-text@3.32.0)(@tiptap/extensions@3.32.0)(@tiptap/html@3.32.0)(@tiptap/pm@3.32.0)(@tiptap/starter-kit@3.32.0):
-    resolution: {integrity: sha512-mYeKpMfaa3X0xst1Q8DmaPQGTXHeWGWfrvq7fpzG+YrNCvt38OpwX6sebJIzXtXsdxRGR9cSJjvHupidDvJ8Kw==}
+  /@edifice.io/tiptap-extensions@2.6.20-develop.20261217100908(@edifice.io/utilities@2.6.20-develop.20261217100908)(@tiptap/core@3.32.0)(@tiptap/extension-blockquote@3.32.0)(@tiptap/extension-bold@3.32.0)(@tiptap/extension-code-block@3.32.0)(@tiptap/extension-code@3.32.0)(@tiptap/extension-document@3.32.0)(@tiptap/extension-hard-break@3.32.0)(@tiptap/extension-heading@3.32.0)(@tiptap/extension-highlight@3.32.0)(@tiptap/extension-horizontal-rule@3.32.0)(@tiptap/extension-image@3.32.0)(@tiptap/extension-italic@3.32.0)(@tiptap/extension-link@3.32.0)(@tiptap/extension-list@3.32.0)(@tiptap/extension-paragraph@3.32.0)(@tiptap/extension-strike@3.32.0)(@tiptap/extension-table@3.32.0)(@tiptap/extension-text-style@3.32.0)(@tiptap/extension-text@3.32.0)(@tiptap/extensions@3.32.0)(@tiptap/html@3.32.0)(@tiptap/pm@3.32.0)(@tiptap/starter-kit@3.32.0):
+    resolution: {integrity: sha512-dwz8WljzrTsFl8uiWNQk93fL9FZ97xko3LydLgxl9q52MXRRF6UaXDK3zOzsCVloPiPTVOoUgxOJLrIJVc+VqA==}
     peerDependencies:
-      '@edifice.io/utilities': 2.6.13-develop.20261109162922
+      '@edifice.io/utilities': 2.6.20-develop.20261217100908
       '@tiptap/core': 3.32.0
       '@tiptap/extension-blockquote': 3.32.0
       '@tiptap/extension-bold': 3.32.0
@@ -232,7 +232,7 @@ packages:
       '@tiptap/pm': 3.32.0
       '@tiptap/starter-kit': 3.32.0
     dependencies:
-      '@edifice.io/utilities': 2.6.13-develop.20261109162922
+      '@edifice.io/utilities': 2.6.20-develop.20261217100908
       '@tiptap/core': 3.32.0(@tiptap/pm@3.32.0)
       '@tiptap/extension-blockquote': 3.32.0(@tiptap/core@3.32.0)(@tiptap/pm@3.32.0)
       '@tiptap/extension-bold': 3.32.0(@tiptap/core@3.32.0)
@@ -258,8 +258,8 @@ packages:
       '@tiptap/starter-kit': 3.32.0
     dev: false
 
-  /@edifice.io/utilities@2.6.13-develop.20261109162922:
-    resolution: {integrity: sha512-qEGOpnjf7NuTkjdDzTbHccwLhteKdR3kJywwu/iaMOuuYFD9qGHKDVxsngXmqvfAgZ4mKPMZhLse0iIDXE1PFA==}
+  /@edifice.io/utilities@2.6.20-develop.20261217100908:
+    resolution: {integrity: sha512-o0ed3EhxjvVA41KKoYrWpN2lG5IHays9w/2/eJEdyFD/npi62JrmKofzwocnlmL6IzZoTUmypl0nAQ+YKmD7DQ==}
     dev: false
 
   /@esbuild/aix-ppc64@0.21.5:
